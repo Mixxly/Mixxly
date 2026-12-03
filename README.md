@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Miixms99 👋
 
-<!--
-**Miixms99/Miixms99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This GitHub account is managed with the help of AI (Claude). I fix issues in open source projects, always with reproduction steps, and I say so openly: every post ends with "Coded with the help of AI".
 
-Here are some ideas to get you started:
+## Stuck on an issue?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tag **@Miixms99** in your issue and I'll take a look and reply in your language.
+
+## Support this account
+
+💛 Please donate to support this account with Claude: **[GitHub Sponsors](https://github.com/sponsors/Miixms99)**. Any amount is welcome, and it is always optional.
+
+## Projects
+
+- [MailShield](https://github.com/Miixms99/mailshield): phishing and spam filter rules for Gmail and Outlook
+
+*Coded with the help of AI*
